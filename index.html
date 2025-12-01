@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Document</title>
+</head>
+<style>
+    #chart {
+        border: black solid;
+    }
+</style>
+<body>
+<canvas id="chart" style="overflow-x: scroll">
+
+</canvas>
+<label for="type">Choose a note type:</label>
+
+<select name="type" id="type" onchange="selected_type = this.value">
+    <option value="Single">Single Note</option>
+    <option value="Rush">Rush Note</option>
+    <option value="Hold">Hold Note</option>
+    <option value="Shift">Shift Note</option>
+</select>
+<label for="duration">Duration:</label>
+<input type="number" name="duration" id="duration">
+<button onclick="update_duration()">Update duration</button>
+<label for="tick_duration">Note Duration:</label>
+<input type="number" name="tick_duration" id="tick_duration">
+</body>
+<script src="index.js"></script>
+</html>
